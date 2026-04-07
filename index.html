@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EQUILIMPIA | Eficiencia Hípica e Industrial</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Montserrat:wght@800;900&display=swap');
+        
+        :root {
+            --primary: #27AE60;
+            --dark: #1B2631;
+        }
+
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; overflow-x: hidden; }
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+
+        .hero-overlay {
+            background: linear-gradient(to bottom, rgba(27, 38, 49, 0.85) 0%, rgba(27, 38, 49, 0.5) 100%);
+        }
+
+        .cta-glow {
+            box-shadow: 0 0 20px rgba(39, 174, 96, 0.4);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .cta-glow:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 35px rgba(39, 174, 96, 0.7);
+        }
+
+        .video-card {
+            border-radius: 1.5rem;
+            overflow: hidden;
+            aspect-ratio: 9/16;
+            background: #000;
+            position: relative;
+            transition: all 0.4s ease;
+        }
+
+        .video-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+        }
+
+        .video-card video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.7;
+            transition: transform 0.5s ease;
+        }
+
+        .video-card:hover video {
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            width: 55px;
+            height: 55px;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 28px;
+            box-shadow: 2px 5px 15px rgba(0,0,0,0.3);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            animation: pulse-green 2s infinite;
+        }
+
+        @keyframes pulse-green {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        @media (min-width: 768px) {
+            .whatsapp-float {
+                width: 65px;
+                height: 65px;
+                bottom: 40px;
+                right: 40px;
+            }
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1) rotate(5deg);
+            background-color: #128c7e;
+        }
+
+        .hover-card {
+            transition: all 0.3s ease;
+        }
+        .hover-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 h-16 md:h-20 flex justify-between items-center">
+            <div class="text-xl md:text-2xl font-black tracking-tighter text-slate-800">
+                <span class="text-[#27AE60]">EQUILIMPIA</span>
+            </div>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#beneficios" class="font-bold text-slate-600 hover:text-[#27AE60] transition-colors">Beneficios</a>
+                <a href="#tecnologia" class="font-bold text-slate-600 hover:text-[#27AE60] transition-colors">Tecnología</a>
+                <a href="#contacto" class="bg-[#27AE60] text-white px-6 py-2 rounded-lg font-black cta-glow text-sm hover:scale-105 active:scale-95">CONSULTAR PRECIO</a>
+            </div>
+            <a href="#contacto" class="md:hidden bg-[#27AE60] text-white px-4 py-2 rounded-lg font-black text-xs active:scale-95 transition-transform">COTIZAR</a>
+        </div>
+    </nav>
+
+    <header class="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+        <img src="https://i.ibb.co/RGDzz5BH/equilimpia-maquina-1920x1080.jpg" class="absolute inset-0 w-full h-full object-cover object-center" alt="Maquinaria EQUILIMPIA en uso real">
+        <div class="absolute inset-0 hero-overlay"></div>
+        
+        <div class="relative z-10 text-center px-4 md:px-6 max-w-5xl" data-aos="fade-up">
+            <span class="bg-[#27AE60]/20 text-[#27AE60] border border-[#27AE60]/30 px-4 py-1 rounded-full text-[10px] md:text-xs font-black uppercase tracking-widest mb-4 inline-block">Ingeniería para el Sector Hípico</span>
+            <h1 class="text-3xl md:text-6xl font-black text-white mb-4 md:mb-6 leading-tight uppercase">
+                REDUZCA HASTA UN 70% EL TIEMPO DE LIMPIEZA Y LOS COSTOS OPERATIVOS
+            </h1>
+            <p class="text-lg md:text-2xl text-slate-200 mb-6 md:mb-8 max-w-3xl mx-auto font-light leading-relaxed">
+                Automatice la gestión de residuos orgánicos con tecnología de succión por turbina. Más eficiencia, menos esfuerzo y mayor rentabilidad.
+            </p>
+            
+            <div class="flex flex-wrap justify-center gap-3 md:gap-4 mb-8 md:mb-10 text-white font-bold text-xs md:text-base">
+                <span class="bg-black/20 px-3 py-1 rounded-lg backdrop-blur-sm">✔ Reducción de costos</span>
+                <span class="bg-black/20 px-3 py-1 rounded-lg backdrop-blur-sm">✔ Mayor higiene</span>
+                <span class="bg-black/20 px-3 py-1 rounded-lg backdrop-blur-sm">✔ Retorno rápido</span>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center font-black mb-8">
+                <a href="#contacto" class="w-full sm:w-auto bg-[#27AE60] text-white px-8 md:px-10 py-4 md:py-5 rounded-xl text-base md:text-lg uppercase cta-glow active:scale-95 transition-all">Solicitar cotización ahora</a>
+                <a href="#proceso" class="w-full sm:w-auto bg-white/10 text-white border border-white/20 backdrop-blur-md px-8 md:px-10 py-4 md:py-5 rounded-xl text-base md:text-lg uppercase hover:bg-white/20 hover:scale-105 active:scale-95 transition-all">Ver la máquina en acción</a>
+            </div>
+
+            <p class="text-white/70 text-[10px] md:text-xs font-bold uppercase tracking-widest max-w-md mx-auto" data-aos="fade-in" data-aos-delay="400">
+                Utilizada en establecimientos y campos que buscan máxima eficiencia en limpieza
+            </p>
+        </div>
+    </header>
+
+    <section class="py-16 md:py-24 bg-white border-b border-slate-100">
+        <div class="max-w-5xl mx-auto px-4 md:px-6 text-center">
+            <div class="mb-10" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-black text-slate-900 mb-4 uppercase tracking-tight">Mire cómo reduce horas de trabajo en minutos</h2>
+                <p class="text-lg text-slate-600 font-medium italic tracking-wide">"Resultados reales en condiciones de trabajo exigentes"</p>
+                <div class="w-24 h-2 bg-[#27AE60] mx-auto mt-6"></div>
+            </div>
+            
+            <div class="relative rounded-3xl overflow-hidden shadow-2xl bg-black aspect-video group" data-aos="zoom-in">
+                <video autoplay muted loop playsinline class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <source src="https://i.imgur.com/VTfgVWR.mp4" type="video/mp4">
+                </video>
+                <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent pointer-events-none"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 md:py-24 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 grid md:grid-cols-2 gap-12 md:gap-16 items-center">
+            <div data-aos="fade-right">
+                <h2 class="text-3xl md:text-4xl font-black text-slate-900 mb-6 md:mb-8 leading-tight uppercase">¿CUÁNTO DINERO PIERDE HOY EN MANEJO MANUAL?</h2>
+                <p class="text-base md:text-lg text-slate-600 mb-6 leading-relaxed">La limpieza tradicional con horquilla y carretilla es costosa y compromete la <strong>salud respiratoria</strong> de sus caballos.</p>
+                <div class="space-y-4">
+                    <div class="flex items-start space-x-3 text-red-600 font-bold">
+                        <i class="fas fa-times-circle mt-1"></i> <span>Altos costos en jornales innecesarios.</span>
+                    </div>
+                    <div class="flex items-start space-x-3 text-red-600 font-bold">
+                        <i class="fas fa-times-circle mt-1"></i> <span>Acumulación ineficiente de residuos.</span>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-slate-100 p-6 md:p-8 rounded-3xl border-l-8 border-[#27AE60] hover:shadow-xl transition-shadow" data-aos="fade-left">
+                <h3 class="text-xl md:text-2xl font-black mb-4 uppercase">La Solución Directa</h3>
+                <p class="text-slate-700 italic text-base md:text-lg leading-relaxed">"EQUILIMPIA no es solo una máquina; es un sistema de gestión que convierte el residuo en recurso con el mínimo esfuerzo."</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="beneficios" class="py-16 md:py-24 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 md:px-6">
+            <div class="text-center mb-12 md:min-h-16">
+                <h2 class="text-3xl md:text-4xl font-black mb-4 uppercase tracking-tight leading-tight">Rentabilidad en cada jornada</h2>
+                <div class="w-24 h-2 bg-[#27AE60] mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8 md:gap-12">
+                <div class="p-6 md:p-8 bg-white/5 rounded-2xl border border-white/10 hover-card" data-aos="fade-up">
+                    <i class="fas fa-stopwatch text-3xl md:text-4xl text-[#27AE60] mb-6"></i>
+                    <h3 class="text-xl md:text-2xl font-black mb-4 uppercase">Ahorro de Tiempo</h3>
+                    <p class="text-slate-400 leading-relaxed text-sm md:text-base">Reduce hasta un <span class="text-white font-bold">70% el tiempo de limpieza</span>. Libere a su personal para tareas más productivas.</p>
+                </div>
+                <div class="p-6 md:p-8 bg-white/5 rounded-2xl border border-white/10 hover-card" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-heartbeat text-3xl md:text-4xl text-[#27AE60] mb-6"></i>
+                    <h3 class="text-xl md:text-2xl font-black mb-4 uppercase">Sanidad Animal</h3>
+                    <p class="text-slate-400 leading-relaxed text-sm md:text-base">Elimina el polvillo en suspensión, cuidando la salud de sus caballos de forma inmediata.</p>
+                </div>
+                <div class="p-6 md:p-8 bg-white/5 rounded-2xl border border-white/10 hover-card" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-hand-holding-usd text-3xl md:text-4xl text-[#27AE60] mb-6"></i>
+                    <h3 class="text-xl md:text-2xl font-black mb-4 uppercase">Menor Esfuerzo</h3>
+                    <p class="text-slate-400 leading-relaxed text-sm md:text-base">Disminuye la carga física del personal y optimiza el uso de la cama del box.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 md:py-24 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 md:px-6">
+            <div class="text-center mb-12 md:mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-black text-slate-900 mb-4 uppercase tracking-tight">¿Por qué elegir EQUILIMPIA?</h2>
+                <div class="w-24 h-2 bg-[#27AE60] mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-8">
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-2 group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-12 h-12 bg-[#27AE60]/10 rounded-full flex items-center justify-center mb-4 group-hover:bg-[#27AE60] group-hover:text-white transition-all">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <p class="font-bold text-slate-800 text-sm md:text-base">Máxima eficiencia operativa</p>
+                </div>
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-2 group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 bg-[#27AE60]/10 rounded-full flex items-center justify-center mb-4 group-hover:bg-[#27AE60] group-hover:text-white transition-all">
+                        <i class="fas fa-users-slash"></i>
+                    </div>
+                    <p class="font-bold text-slate-800 text-sm md:text-base">Menor dependencia de personal</p>
+                </div>
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-2 group" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-12 h-12 bg-[#27AE60]/10 rounded-full flex items-center justify-center mb-4 group-hover:bg-[#27AE60] group-hover:text-white transition-all">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <p class="font-bold text-slate-800 text-sm md:text-base">Diseño para entornos exigentes</p>
+                </div>
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-2 group" data-aos="fade-up" data-aos-delay="400">
+                    <div class="w-12 h-12 bg-[#27AE60]/10 rounded-full flex items-center justify-center mb-4 group-hover:bg-[#27AE60] group-hover:text-white transition-all">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <p class="font-bold text-slate-800 text-sm md:text-base">Bajo mantenimiento técnico</p>
+                </div>
+            </div>
+
+            <div class="mt-12 md:mt-16 text-center" data-aos="zoom-in">
+                <a href="#contacto" class="w-full sm:w-auto inline-block bg-[#27AE60] text-white px-10 md:px-12 py-4 md:py-5 rounded-xl font-black text-base md:text-lg uppercase cta-glow active:scale-95 transition-all">
+                    Solicitar cotización ahora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="proceso" class="py-16 md:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-black mb-12 md:mb-16 uppercase italic tracking-tighter">Ciclo de Trabajo Continuo</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                <div class="video-card mx-auto w-full max-w-sm lg:max-w-none" data-aos="zoom-in">
+                    <video muted loop playsinline autoplay class="w-full h-full object-cover">
+                        <source src="https://i.imgur.com/VTfgVWR.mp4" type="video/mp4">
+                    </video>
+                    <div class="absolute bottom-6 left-6 text-left">
+                        <h4 class="text-white font-black text-xl">01. SUCCIÓN</h4>
+                        <p class="text-[#27AE60] text-sm font-bold uppercase">Turbina de alto vacío</p>
+                    </div>
+                </div>
+                <div class="video-card mx-auto w-full max-w-sm lg:max-w-none" data-aos="zoom-in" data-aos-delay="100">
+                    <video muted loop playsinline autoplay class="w-full h-full object-cover">
+                        <source src="https://i.imgur.com/H7RxCW6.mp4" type="video/mp4">
+                    </video>
+                    <div class="absolute bottom-6 left-6 text-left">
+                        <h4 class="text-white font-black text-xl">02. TRANSPORTE</h4>
+                        <p class="text-[#27AE60] text-sm font-bold uppercase">Logística ágil</p>
+                    </div>
+                </div>
+                <div class="video-card mx-auto w-full max-w-sm lg:max-w-none sm:col-span-2 lg:col-span-1" data-aos="zoom-in" data-aos-delay="200">
+                    <video muted loop playsinline autoplay class="w-full h-full object-cover">
+                        <source src="https://i.imgur.com/pB3DmnK.mp4" type="video/mp4">
+                    </video>
+                    <div class="absolute bottom-6 left-6 text-left">
+                        <h4 class="text-white font-black text-xl">03. ESPARCIDO</h4>
+                        <p class="text-[#27AE60] text-sm font-bold uppercase">Abonado técnico</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tecnologia" class="py-16 md:py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 md:px-6">
+            <h2 class="text-2xl md:text-3xl font-black text-center mb-8 md:mb-12 uppercase tracking-tight">Ingeniería Construida para Durar</h2>
+            <div class="bg-slate-50 rounded-2xl md:rounded-3xl shadow-xl overflow-hidden border border-slate-100">
+                <div class="p-5 md:p-8 border-b border-slate-200 flex justify-between items-center group hover:bg-slate-100 transition-colors">
+                    <span class="font-bold text-slate-500 uppercase tracking-widest text-[10px] md:text-sm">Sistema de Succión</span>
+                    <span class="font-black text-slate-900 text-xs md:text-base text-right">Turbina de alto vacío anti-atascos</span>
+                </div>
+                <div class="p-5 md:p-8 border-b border-slate-200 flex justify-between items-center bg-white group hover:bg-slate-100 transition-colors">
+                    <span class="font-bold text-slate-500 uppercase tracking-widest text-[10px] md:text-sm">Chasis Industrial</span>
+                    <span class="font-black text-slate-900 text-xs md:text-base text-right">Acero reforzado con pintura epoxi</span>
+                </div>
+                <div class="p-5 md:p-8 border-b border-slate-200 flex justify-between items-center group hover:bg-slate-100 transition-colors">
+                    <span class="font-bold text-slate-500 uppercase tracking-widest text-[10px] md:text-sm">Maniobrabilidad</span>
+                    <span class="font-black text-slate-900 text-xs md:text-base text-right">Eje corto para pasillos estrechos</span>
+                </div>
+                <div class="p-5 md:p-8 flex justify-between items-center bg-white group hover:bg-slate-100 transition-colors">
+                    <span class="font-bold text-slate-500 uppercase tracking-widest text-[10px] md:text-sm">Versatilidad</span>
+                    <span class="font-black text-slate-900 text-xs md:text-base text-right">Compatible con tractores y utilitarios</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 md:py-24 bg-slate-900 text-white overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 md:px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <i class="fas fa-comments text-[#27AE60] text-4xl mb-4"></i>
+                <h2 class="text-3xl md:text-4xl font-black uppercase tracking-tight">Lo que dicen nuestros clientes</h2>
+                <div class="w-16 h-1 bg-[#27AE60] mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white/5 p-8 rounded-3xl border border-white/10 hover:bg-white/10 transition-all duration-300" data-aos="fade-up">
+                    <div class="text-yellow-400 mb-4 text-sm">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="font-bold text-[#27AE60] mb-3 uppercase tracking-wide">Reducción de costos directa</p>
+                    <i class="fas fa-quote-left text-[#27AE60] text-3xl mb-4 opacity-50 block"></i>
+                    <p class="text-lg italic leading-relaxed mb-8">
+                        "Desde que incorporamos la máquina, reducimos más del 50% del tiempo de limpieza diaria. Antes necesitábamos varias personas, hoy lo resolvemos en minutos."
+                    </p>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-10 h-1 bg-[#27AE60]"></div>
+                        <div class="text-left">
+                            <p class="font-black uppercase tracking-widest text-xs">Establecimiento Agropecuario</p>
+                            <p class="text-[#27AE60] text-[10px] font-bold uppercase">Santa Fe, Argentina</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white/5 p-8 rounded-3xl border border-white/10 hover:bg-white/10 transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-yellow-400 mb-4 text-sm">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="font-bold text-[#27AE60] mb-3 uppercase tracking-wide">Salud animal garantizada</p>
+                    <i class="fas fa-quote-left text-[#27AE60] text-3xl mb-4 opacity-50 block"></i>
+                    <p class="text-lg italic leading-relaxed mb-8">
+                        "La calidad del aire en los boxes mejoró notablemente al no levantar polvo. Es una inversión que se paga sola con la sanidad de los caballos."
+                    </p>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-10 h-1 bg-[#27AE60]"></div>
+                        <div class="text-left">
+                            <p class="font-black uppercase tracking-widest text-xs">Ricardo Méndez</p>
+                            <p class="text-[#27AE60] text-[10px] font-bold uppercase">Propietario de Haras</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white/5 p-8 rounded-3xl border border-white/10 hover:bg-white/10 transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-yellow-400 mb-4 text-sm">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="font-bold text-[#27AE60] mb-3 uppercase tracking-wide">Practicidad absoluta</p>
+                    <i class="fas fa-quote-left text-[#27AE60] text-3xl mb-4 opacity-50 block"></i>
+                    <p class="text-lg italic leading-relaxed mb-8">
+                        "Lo que más nos sorprendió fue la versatilidad. Aspiramos el residuo y lo esparcimos directamente como abono. Practicidad pura para el día a día."
+                    </p>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-10 h-1 bg-[#27AE60]"></div>
+                        <div class="text-left">
+                            <p class="font-black uppercase tracking-widest text-xs">Ing. Eduardo Rossi</p>
+                            <p class="text-[#27AE60] text-[10px] font-bold uppercase">Campo de Cría</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 md:py-20 bg-slate-50 border-b border-slate-200 overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 md:px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-black text-slate-900 mb-8 uppercase tracking-tight" data-aos="fade-up">Una inversión que se recupera rápidamente</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="text-3xl font-black text-[#27AE60] mb-2">- 50%</div>
+                    <p class="text-xs font-black uppercase text-slate-500 tracking-widest">Mano de obra</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="text-3xl font-black text-[#27AE60] mb-2">- 70%</div>
+                    <p class="text-xs font-black uppercase text-slate-500 tracking-widest">Tiempo diario</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="text-3xl font-black text-[#27AE60] mb-2">+ 100%</div>
+                    <p class="text-xs font-black uppercase text-slate-500 tracking-widest">Eficiencia Sanitaria</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-16 md:py-24 bg-[#27AE60]">
+        <div class="max-w-4xl mx-auto px-4 md:px-6 text-center text-white">
+            <h2 class="text-3xl md:text-6xl font-black mb-6 md:mb-8 italic uppercase tracking-tighter leading-tight">Empiece a ahorrar tiempo y dinero desde hoy</h2>
+            <p class="text-lg md:text-xl mb-10 md:mb-12 font-bold tracking-tight px-4 leading-relaxed">Solicite hoy su cotización. Producción bajo pedido con cupos limitados según demanda.</p>
+            
+            <form class="bg-white p-6 md:p-12 rounded-[1.5rem] md:rounded-[2rem] text-left shadow-2xl grid md:grid-cols-2 gap-4 md:gap-6" onsubmit="event.preventDefault(); alert('Mensaje enviado. Un asesor se contactará en breve.');">
+                <div class="space-y-1 md:space-y-2">
+                    <label class="text-[10px] md:text-xs font-black text-slate-400 uppercase tracking-widest">Nombre Completo</label>
+                    <input type="text" required class="w-full border-b-2 border-slate-200 py-3 outline-none focus:border-[#27AE60] text-slate-800 transition-all text-sm md:text-base bg-transparent" placeholder="Ej: Juan Pérez">
+                </div>
+                <div class="space-y-1 md:space-y-2">
+                    <label class="text-[10px] md:text-xs font-black text-slate-400 uppercase tracking-widest">Empresa / Establecimiento</label>
+                    <input type="text" required class="w-full border-b-2 border-slate-200 py-3 outline-none focus:border-[#27AE60] text-slate-800 transition-all text-sm md:text-base bg-transparent" placeholder="Nombre de su empresa">
+                </div>
+                <div class="md:col-span-2 space-y-1 md:space-y-2">
+                    <label class="text-[10px] md:text-xs font-black text-slate-400 uppercase tracking-widest">WhatsApp de contacto</label>
+                    <input type="tel" required class="w-full border-b-2 border-slate-200 py-3 outline-none focus:border-[#27AE60] text-slate-800 transition-all text-sm md:text-base bg-transparent" placeholder="+54 9 ...">
+                </div>
+                <button type="submit" class="w-full md:col-span-2 bg-slate-900 text-white py-5 md:py-6 rounded-2xl font-black text-xl md:text-2xl uppercase cta-glow mt-4 active:scale-95 transition-all transform hover:scale-[1.02]">Hablar con un asesor</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-slate-900 text-center border-t border-white/5">
+        <p class="text-slate-500 font-bold text-[10px] md:text-xs uppercase tracking-widest px-4">© 2026 EQUILIMPIA | Innovación en Gestión Orgánica</p>
+    </footer>
+
+    <a href="https://wa.me/549XXXXXXXXXX" class="whatsapp-float" target="_blank" aria-label="Contacto por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ 
+            duration: 800, 
+            once: true,
+            disable: 'mobile'
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
